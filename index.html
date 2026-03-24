@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amine Essahfi | Platform Engineer</title>
+    <style>
+        /* Simple CSS for immediate visibility */
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: #0f172a;
+            color: #f1f5f9;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            border: 1px solid #334155;
+        }
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #60a5fa, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .tagline {
+            font-size: 1.5rem;
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        .skill {
+            background: #1e293b;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid #334155;
+        }
+        .cta {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        .btn {
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .btn-primary {
+            background: #3b82f6;
+            color: white;
+        }
+        .btn-secondary {
+            background: transparent;
+            color: #60a5fa;
+            border: 2px solid #3b82f6;
+        }
+        .terminal {
+            background: #1e293b;
+            border-radius: 10px;
+            padding: 20px;
+            font-family: 'JetBrains Mono', monospace;
+            margin: 40px 0;
+            border: 1px solid #334155;
+        }
+        .terminal-line {
+            margin: 5px 0;
+            color: #10b981;
+        }
+        .terminal-output {
+            color: #60a5fa;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        .project {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+        }
+        .project h3 {
+            color: #f1f5f9;
+            margin-top: 0;
+        }
+        .project p {
+            color: #94a3b8;
+        }
+        .warning {
+            background: #fef3c7;
+            color: #92400e;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 1px solid #fbbf24;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="warning">
+            <strong>Note:</strong> This is a simplified version because GitHub Pages cache is broken. Full interactive version coming soon.
+        </div>
+        
+        <div class="hero">
+            <h1>Amine Essahfi</h1>
+            <div class="tagline">Platform Engineer with DataOps & Telco Specialization</div>
+            
+            <div class="skills">
+                <div class="skill">AWS</div>
+                <div class="skill">Kubernetes</div>
+                <div class="skill">Terraform</div>
+                <div class="skill">Docker</div>
+                <div class="skill">Python</div>
+                <div class="skill">Data Infrastructure</div>
+                <div class="skill">Cost Optimization</div>
+                <div class="skill">Edge Computing</div>
+            </div>
+            
+            <p>Building internal developer platforms and data tools at scale. Specializing in telco infrastructure and data pipeline optimization.</p>
+            
+            <div class="cta">
+                <a href="https://www.linkedin.com/in/amine-essahfi-834a59126" class="btn btn-primary" target="_blank">Connect on LinkedIn</a>
+                <a href="mailto:amine.essahfi@gmail.com" class="btn btn-secondary">Email Me</a>
+            </div>
+        </div>
+        
+        <div class="terminal">
+            <div class="terminal-line">$ whoami</div>
+            <div class="terminal-output">Amine Essahfi - Platform Engineer</div>
+            <div class="terminal-line">$ cat specialty.txt</div>
+            <div class="terminal-output">Platform Engineering + DataOps + Telco Infrastructure</div>
+            <div class="terminal-line">$ ls experience/</div>
+            <div class="terminal-output">semtech-ota-platform/ data-insight-tools/ sim-tooling/</div>
+            <div class="terminal-line">$ connect --platform-engineering</div>
+            <div class="terminal-output">Ready to build your internal developer platform.</div>
+        </div>
+        
+        <h2>Platform Engineering Projects</h2>
+        <div class="projects">
+            <div class="project">
+                <h3>Semtech OTA Platform</h3>
+                <p>Internal developer platform for over-the-air updates across IoT devices.</p>
+                <p><strong>Tech:</strong> Kubernetes, AWS, Terraform, Go</p>
+                <p><strong>Impact:</strong> Reduced deployment time by 70%</p>
+            </div>
+            <div class="project">
+                <h3>Data Insight Tools</h3>
+                <p>Real-time data pipeline and visualization platform for telco metrics.</p>
+                <p><strong>Tech:</strong> Python, Apache Airflow, PostgreSQL, React</p>
+                <p><strong>Impact:</strong> Processed 2TB+ daily data</p>
+            </div>
+            <div class="project">
+                <h3>SIM Tooling Platform</h3>
+                <p>Management platform for SIM card provisioning and lifecycle.</p>
+                <p><strong>Tech:</strong> Docker, Node.js, MongoDB, Redis</p>
+                <p><strong>Impact:</strong> Managed 500k+ SIM cards</p>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin: 60px 0; padding: 30px; background: #1e293b; border-radius: 10px; border: 1px solid #334155;">
+            <h2>AWS Cost Optimization Calculator</h2>
+            <p>Interactive calculator showing potential savings (Coming soon in full version)</p>
+            <p><em>Typical savings: 30%+ on AWS infrastructure costs</em></p>
+        </div>
+        
+        <div style="text-align: center; color: #94a3b8; font-size: 0.9rem; margin-top: 60px; padding-top: 20px; border-top: 1px solid #334155;">
+            <p>© 2026 Amine Essahfi | Platform Engineer | Built because GitHub Pages cache is broken</p>
+            <p>Full interactive React version available once cache issues are resolved</p>
+        </div>
+    </div>
+</body>
+</html>
